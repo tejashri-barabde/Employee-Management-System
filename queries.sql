@@ -354,7 +354,6 @@ select
     row_number() over (order by salary desc) as row_num
 from employees;
 
-
 -- Rank employees based on salary.
 select
     employee_id,
@@ -369,8 +368,8 @@ select employee_id,first_name,last_name,salary,
 dense_rank() over(order by salary desc) as salary_rank
 from employees;
 
--- Rank employees within each department based on salary.
 
+-- Rank employees within each department based on salary.
 select
     employee_id,
     first_name,
