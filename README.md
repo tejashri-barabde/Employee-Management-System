@@ -29,6 +29,7 @@ The project consists of three main tables:
 - Subqueries
 - CASE Statements
 - Common Table Expressions (CTEs)
+- Window Functions
 
 ## How to Run the Project
 
